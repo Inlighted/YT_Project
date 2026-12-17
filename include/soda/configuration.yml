@@ -1,0 +1,9 @@
+data_source pg_datasource:
+  type: postgres
+  username: ${ELT_DATABASE_USERNAME}
+  password: ${ELT_DATABASE_PASSWORD}
+  host: ${ELT_DATABASE_HOST}
+  port: ${ELT_DATABASE_PORT}
+  database: ${ELT_DATABASE_NAME}
+  schema: ${SCHEMA}
+
